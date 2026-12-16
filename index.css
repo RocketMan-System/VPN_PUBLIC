@@ -6561,4 +6561,83 @@ footer .footerLicense {
     min-height: 120px;
   }
 }
+.pb-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+  animation: fadeIn 0.15s ease;
+}
+.pb-modal {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #1b1f2a;
+  color: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+}
+.pb-modal h3 {
+  margin: 0 0 16px;
+}
+.pb-modal__close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  background: none;
+  border: 0;
+  color: inherit;
+  font-size: 28px;
+  cursor: pointer;
+}
+.pb-modal__group {
+  margin-bottom: 16px;
+}
+.pb-modal__title {
+  font-size: 0.85em;
+  opacity: 0.7;
+  margin-bottom: 8px;
+}
+.pb-modal__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pb-modal__tabs button {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.pb-modal__tabs button.active {
+  background: #3d7bff;
+  border-color: #3d7bff;
+}
+.pb-modal__file {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  color: inherit;
+  text-decoration: none;
+  word-break: break-all;
+}
+.pb-modal__file:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+.pb-modal__empty {
+  opacity: 0.7;
+}
 
