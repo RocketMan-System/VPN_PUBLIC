@@ -3280,6 +3280,196 @@ html.wiki-route::-webkit-scrollbar-corner {
   text-align: center;
   margin: 16px 0;
 }
+.payment-crypto-section .crypto-wallets {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.payment-crypto-section .crypto-wallets .crypto-label {
+  color: #7a8094;
+}
+.payment-crypto-section .crypto-wallets .crypto-wallet-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #7a8094;
+  color: #eef0f8;
+  text-decoration: none;
+}
+.payment-crypto-section .crypto-wallets .crypto-wallet-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.payment-crypto-section .crypto-wallets .crypto-wallet-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.payment-crypto-section .crypto-wallets .crypto-wallet-hint {
+  font-size: 12px;
+  color: #7a8094;
+}
+html.dapp-minimal .site-header,
+html.dapp-minimal .site-footer,
+html.dapp-minimal #hero {
+  display: none !important;
+}
+html.dapp-minimal .site-main {
+  padding-top: 0;
+}
+html.dapp-minimal .payment-crypto-section {
+  margin-top: 0;
+}
+html.dapp-minimal .payment-crypto-section .container {
+  padding: 0 8px;
+}
+html.dapp-minimal .payment-crypto-section .payment-crypto-wrapper {
+  padding: 16px 12px;
+}
+html.dapp-minimal .payment-crypto-section .payment-crypto-form {
+  gap: 12px;
+}
+html.dapp-minimal .payment-crypto-section .payment-crypto-form h2 {
+  margin-bottom: 0;
+  font-size: 1.2em;
+}
+html.dapp-minimal .payment-crypto-section .payment-crypto-form .crypto-details {
+  gap: 10px;
+}
+html.dapp-minimal .payment-crypto-section .payment-crypto-form .crypto-details .crypto_image {
+  max-width: 200px;
+}
+html.dapp-minimal .payment-crypto-section .payment-crypto-form .crypto-details .crypto-row {
+  font-size: 1em;
+}
+html.dapp-minimal .payment-crypto-section .payment-crypto-form .crypto-details .crypto-warning {
+  font-size: 0.85em !important;
+  margin-top: 4px !important;
+}
+html.dapp-minimal .crypto-wallets {
+  display: none;
+}
+.payment-crypto-section .crypto-pay {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.payment-crypto-section .crypto-pay .crypto-pay-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.05em;
+  font-weight: bold;
+  background: linear-gradient(135deg, #6366f1 0%, #4f46e5 55%, #06b6d4 100%);
+  color: #ffffff;
+}
+.payment-crypto-section .crypto-pay .crypto-pay-btn:disabled {
+  opacity: 0.6;
+}
+.payment-crypto-section .crypto-pay .crypto-pay-done {
+  text-align: center;
+  color: #34d399;
+  font-weight: bold;
+}
+.payment-crypto-section .crypto-pay .crypto-error {
+  margin: 0;
+}
+.payment-sbp-section {
+  margin-top: 10px;
+}
+.payment-sbp-section .container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+.payment-sbp-section .payment-sbp-wrapper {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  background: rgba(14, 16, 24, 0.82);
+  border-radius: 8px;
+  padding: 32px 24px;
+}
+.payment-sbp-section .payment-sbp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.payment-sbp-section .payment-sbp-form h2 {
+  text-align: center;
+  color: #818cf8;
+}
+.payment-sbp-section .payment-sbp-form .sbp-details {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.payment-sbp-section .payment-sbp-form .sbp-details .sbp_image {
+  margin: auto;
+  width: 100%;
+  max-width: 280px;
+  border-radius: 12px;
+  background: #fff;
+}
+.payment-sbp-section .payment-sbp-form .sbp-details .sbp-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1em;
+}
+.payment-sbp-section .payment-sbp-form .sbp-details .sbp-row .sbp-label {
+  color: #7a8094;
+}
+.payment-sbp-section .payment-sbp-form .sbp-details .sbp-row .sbp-value {
+  font-weight: bold;
+  color: #eef0f8;
+}
+.payment-sbp-section .payment-sbp-form .sbp-details .sbp-row.sbp-instruction {
+  color: #7a8094;
+  font-size: 0.95em;
+}
+.payment-sbp-section .payment-sbp-form .sbp-details .sbp-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.payment-sbp-section .payment-sbp-form .sbp-details .sbp-buttons .sbp-btn {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1em;
+  text-decoration: none;
+  background: linear-gradient(135deg, #6366f1 0%, #4f46e5 55%, #06b6d4 100%);
+  color: #ffffff;
+}
+.payment-sbp-section .payment-sbp-form .sbp-details .sbp-buttons .sbp-btn.secondary {
+  background: transparent;
+  color: #818cf8;
+  border: 1px solid #818cf8;
+}
+.payment-sbp-section .payment-sbp-form .sbp-error {
+  color: #ff5842;
+  text-align: center;
+  font-weight: bold;
+}
+.payment-sbp-section .payment-sbp-form .sbp-loading {
+  color: #7a8094;
+  text-align: center;
+}
 @font-face {
   font-family: 'Inter';
   font-style: normal;
