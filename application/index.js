@@ -1,5 +1,5 @@
 
-console.log("%cBuild date: 25.12.2026, 00:47:57", "color: #4CAF50; font-weight: bold;");
+console.log("%cBuild date: 25.12.2026, 00:53:44", "color: #4CAF50; font-weight: bold;");
 (() => {
 var __webpack_modules__ = ({
 6774(__unused_rspack_module, exports) {
@@ -5903,6 +5903,35 @@ button.blueBg {
 .bc-open-button {
   align-self: flex-start;
 }
+.bc-button {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  background: var(--rm-tint);
+  border: 1px solid var(--rm-line);
+  border-radius: var(--rm-r);
+}
+.bc-button-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.bc-button-head select {
+  width: auto;
+  flex: 1 1 200px;
+}
+.bc-button-tools {
+  display: flex;
+  gap: 6px;
+  margin-left: auto;
+}
+.bc-button-tools button {
+  min-width: 34px;
+  min-height: 32px;
+  padding: 4px 10px;
+}
 .bc-job {
   display: flex;
   flex-direction: column;
@@ -6026,6 +6055,65 @@ button.blueBg {
   .bc-under {
     flex-direction: column;
     gap: 4px;
+  }
+}
+.bc-messages {
+  max-width: 1400px;
+  container-type: inline-size;
+}
+.bc-messages .bc-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.bc-messages .bc-main,
+.bc-messages .bc-side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+@container (min-width: 820px) {
+  .bc-messages .bc-layout {
+    grid-template-columns: minmax(0, 1fr) clamp(380px, 42%, 560px);
+  }
+  .bc-messages .bc-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .bc-messages .bc-textarea {
+    min-height: 320px;
+  }
+  .bc-messages .bc-side {
+    position: sticky;
+    top: 0;
+    height: calc(100dvh - 178px);
+    min-height: 520px;
+  }
+  .bc-messages .bc-side > .bc-card {
+    flex: none;
+  }
+  .bc-messages .bc-side > .bc-preview {
+    flex: 1 1 0;
+    min-height: 220px;
+  }
+  .bc-messages .bc-preview .st-preview {
+    flex: 1 1 0;
+    min-height: 0;
+    overflow-y: auto;
+  }
+  .bc-messages .bc-side > .bc-queue {
+    flex: 0 1 auto;
+    max-height: 30%;
+    overflow-y: auto;
+  }
+  .bc-messages .bc-actions .bc-buttons button {
+    flex-basis: 140px;
+  }
+}
+@container (min-width: 1200px) {
+  .bc-messages .bc-stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 .admin .geo-panel {
@@ -7394,9 +7482,7 @@ button.blueBg {
   white-space: nowrap;
 }
 .start-trial .st-button,
-.message-texts .st-button,
-.start-trial .bc-button,
-.message-texts .bc-button {
+.message-texts .st-button {
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -7406,33 +7492,25 @@ button.blueBg {
   border-radius: var(--rm-r);
 }
 .start-trial .st-button-head,
-.message-texts .st-button-head,
-.start-trial .bc-button-head,
-.message-texts .bc-button-head {
+.message-texts .st-button-head {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 10px;
 }
 .start-trial .st-button-head select,
-.message-texts .st-button-head select,
-.start-trial .bc-button-head select,
-.message-texts .bc-button-head select {
+.message-texts .st-button-head select {
   width: auto;
   flex: 1 1 200px;
 }
 .start-trial .st-button-tools,
-.message-texts .st-button-tools,
-.start-trial .bc-button-tools,
-.message-texts .bc-button-tools {
+.message-texts .st-button-tools {
   display: flex;
   gap: 6px;
   margin-left: auto;
 }
 .start-trial .st-button-tools button,
-.message-texts .st-button-tools button,
-.start-trial .bc-button-tools button,
-.message-texts .bc-button-tools button {
+.message-texts .st-button-tools button {
   min-width: 34px;
   min-height: 32px;
   padding: 4px 10px;
@@ -49479,7 +49557,7 @@ const BroadcastPreview = ({ ctx, buttons, lang, text, parseMode, img, promo }) =
       { text: label("openPage"), kind: "url" }
     ]
   ];
-  return /* @__PURE__ */ react.createElement("div", { className: "bc-card" }, /* @__PURE__ */ react.createElement("div", { className: "bc-card-head" }, /* @__PURE__ */ react.createElement("h3", null, langString("admin.broadcast.btn.preview", lang.toUpperCase()))), /* @__PURE__ */ react.createElement("div", { className: "st-preview" }, /* @__PURE__ */ react.createElement("div", { className: "st-preview-chat" }, /* @__PURE__ */ react.createElement("div", { className: "st-preview-message" }, /* @__PURE__ */ react.createElement("div", { className: "st-preview-bubble" }, img && /* @__PURE__ */ react.createElement("img", { className: "bc-preview-img", src: img, alt: "" }), /* @__PURE__ */ react.createElement("div", { dangerouslySetInnerHTML: { __html: html } })), rows.map((row, i) => /* @__PURE__ */ react.createElement("div", { className: "st-preview-row", key: i }, row.map((btn, j) => {
+  return /* @__PURE__ */ react.createElement("div", { className: "bc-card bc-preview" }, /* @__PURE__ */ react.createElement("div", { className: "bc-card-head" }, /* @__PURE__ */ react.createElement("h3", null, langString("admin.broadcast.btn.preview", lang.toUpperCase()))), /* @__PURE__ */ react.createElement("div", { className: "st-preview" }, /* @__PURE__ */ react.createElement("div", { className: "st-preview-chat" }, /* @__PURE__ */ react.createElement("div", { className: "st-preview-message" }, /* @__PURE__ */ react.createElement("div", { className: "st-preview-bubble" }, img && /* @__PURE__ */ react.createElement("img", { className: "bc-preview-img", src: img, alt: "" }), /* @__PURE__ */ react.createElement("div", { dangerouslySetInnerHTML: { __html: html } })), rows.map((row, i) => /* @__PURE__ */ react.createElement("div", { className: "st-preview-row", key: i }, row.map((btn, j) => {
     var _a;
     return /* @__PURE__ */ react.createElement("div", { className: `st-preview-btn ${(_a = btn.style) != null ? _a : ""}`, key: j }, btn.text, /* @__PURE__ */ react.createElement("span", { className: "st-preview-btn-icon" }, ICONS[btn.kind]));
   })))))));
@@ -49647,7 +49725,7 @@ const BroadcastQueue = ({ ctx, refreshKey = 0, hideEmpty }) => {
   const items = [...(_a = data == null ? void 0 : data.queue) != null ? _a : [], ...(_b = data == null ? void 0 : data.history) != null ? _b : []];
   if (hideEmpty && items.length === 0) return null;
   let ahead = 0;
-  return /* @__PURE__ */ react.createElement("div", { className: "bc-card" }, /* @__PURE__ */ react.createElement("div", { className: "bc-card-head" }, /* @__PURE__ */ react.createElement("h3", null, langString("admin.broadcast.queue.title"))), items.length === 0 && /* @__PURE__ */ react.createElement("div", { className: "bc-empty" }, langString("admin.broadcast.queue.empty")), items.map((item) => {
+  return /* @__PURE__ */ react.createElement("div", { className: "bc-card bc-queue" }, /* @__PURE__ */ react.createElement("div", { className: "bc-card-head" }, /* @__PURE__ */ react.createElement("h3", null, langString("admin.broadcast.queue.title"))), items.length === 0 && /* @__PURE__ */ react.createElement("div", { className: "bc-empty" }, langString("admin.broadcast.queue.empty")), items.map((item) => {
     var _a2, _b2;
     const active = item.state !== "done" && item.state !== "cancelled";
     const percent = item.total ? Math.round(item.done / item.total * 100) : 100;
@@ -49804,7 +49882,7 @@ const SendMessagePanel = ({ ctx, targets }) => {
     });
   }
   const text = sendMessage[lang];
-  return /* @__PURE__ */ react.createElement("div", { className: "bc" }, /* @__PURE__ */ react.createElement("div", { className: "bc-card" }, /* @__PURE__ */ react.createElement("div", { className: "bc-card-head" }, /* @__PURE__ */ react.createElement("h3", null, langString("admin.broadcast.audience"))), /* @__PURE__ */ react.createElement("label", { className: "bc-field" }, /* @__PURE__ */ react.createElement("span", null, langString("applicationAdminSendMessageType")), /* @__PURE__ */ react.createElement(
+  return /* @__PURE__ */ react.createElement("div", { className: "bc bc-messages" }, /* @__PURE__ */ react.createElement("div", { className: "bc-layout" }, /* @__PURE__ */ react.createElement("div", { className: "bc-main" }, /* @__PURE__ */ react.createElement("div", { className: "bc-card" }, /* @__PURE__ */ react.createElement("div", { className: "bc-card-head" }, /* @__PURE__ */ react.createElement("h3", null, langString("admin.broadcast.audience"))), /* @__PURE__ */ react.createElement("label", { className: "bc-field" }, /* @__PURE__ */ react.createElement("span", null, langString("applicationAdminSendMessageType")), /* @__PURE__ */ react.createElement(
     "select",
     {
       value: sendMessage.filter.active,
@@ -49816,7 +49894,9 @@ const SendMessagePanel = ({ ctx, targets }) => {
     },
     FILTERS.map(([value, key]) => /* @__PURE__ */ react.createElement("option", { key: value, value }, langString(key)))
   )), showTarifFilter && /* @__PURE__ */ react.createElement("div", { className: "bc-field" }, /* @__PURE__ */ react.createElement("span", null, langString("admin.broadcast.tarifs")), /* @__PURE__ */ react.createElement("div", { className: "bc-chips" }, config_tarifs/* .TARIF_LIST.map */.Mb.map((tarif) => {
-    const checked = sendMessage.filter.tarifs.includes(tarif.id);
+    const checked = sendMessage.filter.tarifs.includes(
+      tarif.id
+    );
     return /* @__PURE__ */ react.createElement(
       "button",
       {
@@ -49875,7 +49955,15 @@ const SendMessagePanel = ({ ctx, targets }) => {
       value: text,
       onChange: (e) => updateDraft(lang, e.currentTarget.value)
     }
-  ), /* @__PURE__ */ react.createElement("div", { className: "bc-under" }, /* @__PURE__ */ react.createElement("span", null, langString("admin.broadcast.hint")), /* @__PURE__ */ react.createElement("span", { className: `bc-counter ${text.length > limit ? "bad" : ""}` }, text.length, " / ", limit))), /* @__PURE__ */ react.createElement("div", { className: "bc-card" }, /* @__PURE__ */ react.createElement("div", { className: "bc-card-head" }, /* @__PURE__ */ react.createElement("h3", null, langString("admin.broadcast.extras"))), /* @__PURE__ */ react.createElement("div", { className: "bc-grid" }, /* @__PURE__ */ react.createElement("label", { className: "bc-field" }, /* @__PURE__ */ react.createElement("span", null, langString("admin.broadcast.image")), /* @__PURE__ */ react.createElement(
+  ), /* @__PURE__ */ react.createElement("div", { className: "bc-under" }, /* @__PURE__ */ react.createElement("span", null, langString("admin.broadcast.hint")), /* @__PURE__ */ react.createElement(
+    "span",
+    {
+      className: `bc-counter ${text.length > limit ? "bad" : ""}`
+    },
+    text.length,
+    " / ",
+    limit
+  ))), /* @__PURE__ */ react.createElement("div", { className: "bc-card" }, /* @__PURE__ */ react.createElement("div", { className: "bc-card-head" }, /* @__PURE__ */ react.createElement("h3", null, langString("admin.broadcast.extras"))), /* @__PURE__ */ react.createElement("div", { className: "bc-grid" }, /* @__PURE__ */ react.createElement("label", { className: "bc-field" }, /* @__PURE__ */ react.createElement("span", null, langString("admin.broadcast.image")), /* @__PURE__ */ react.createElement(
     "input",
     {
       type: "url",
@@ -49922,7 +50010,7 @@ const SendMessagePanel = ({ ctx, targets }) => {
       onSave: saved.save,
       onRevert: saved.revert
     }
-  ), saved.failed && /* @__PURE__ */ react.createElement("div", { className: "bc-alert danger" }, langString("admin.broadcast.btn.saveError")), /* @__PURE__ */ react.createElement(
+  ), saved.failed && /* @__PURE__ */ react.createElement("div", { className: "bc-alert danger" }, langString("admin.broadcast.btn.saveError"))), /* @__PURE__ */ react.createElement("div", { className: "bc-side" }, /* @__PURE__ */ react.createElement(
     BroadcastPreview,
     {
       ctx,
@@ -49960,7 +50048,7 @@ const SendMessagePanel = ({ ctx, targets }) => {
     },
     langString("admin.broadcast.send", targets.length),
      false ? 0 : ""
-  ))), /* @__PURE__ */ react.createElement(BroadcastQueue, { ctx, refreshKey }));
+  ))), /* @__PURE__ */ react.createElement(BroadcastQueue, { ctx, refreshKey }))));
 };
 
 ;// CONCATENATED MODULE: ./src/application/pages/admin/modules/PromoModule.tsx
