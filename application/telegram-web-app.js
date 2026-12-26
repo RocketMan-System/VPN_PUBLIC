@@ -1,5 +1,5 @@
 
-console.log("%cBuild date: 26.12.2026, 04:09:30", "color: #4CAF50; font-weight: bold;");
+console.log("%cBuild date: 26.12.2026, 06:55:34", "color: #4CAF50; font-weight: bold;");
 // WebView
 (function () {
   var eventHandlers = {};
