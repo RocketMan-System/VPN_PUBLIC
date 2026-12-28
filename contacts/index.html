@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Contact Us | RocketMan VPN</title>
+		<script>(function(){
+  var langs=["en","uk","ru"];
+  var params=new URLSearchParams(location.search);
+  var lang=params.get('lang');
+  if(langs.indexOf(lang)<0){
+    try{lang=localStorage.getItem('lang')}catch(e){}
+  }
+  if(langs.indexOf(lang)<0){
+    var nav=(navigator.language||'en').toLowerCase();
+    lang=langs.find(function(l){return nav.indexOf(l)===0})||'en';
+  }
+  params.delete('lang');
+  var qs=params.toString();
+  location.replace('/'+lang+'/contacts/'+(qs?'?'+qs:'')+location.hash);
+})();</script>
+		<noscript><meta http-equiv="refresh" content="0;url=/en/contacts/" /></noscript>
+	</head>
+	<body></body>
+</html>
