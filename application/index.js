@@ -1,5 +1,5 @@
 
-console.log("%cBuild date: 30.12.2026, 02:55:14", "color: #4CAF50; font-weight: bold;");
+console.log("%cBuild date: 30.12.2026, 04:31:04", "color: #4CAF50; font-weight: bold;");
 (() => {
 var __webpack_modules__ = ({
 6774(__unused_rspack_module, exports) {
@@ -38043,6 +38043,7 @@ function pbModalUrl(href, open) {
 }
 const PB_PATCH_NOTES_PATH = `${PB_PUBLIC_PATH}/patch-notes`;
 const PB_DISCOUNT_PATH = "/api/proxybridge/discount";
+const PB_SERVERS_PATH = "/api/proxybridge/servers";
 const PB_CHECK_INTERVAL_MS = (/* unused pure expression or super */ null && (60 * 60 * 1e3));
 const PB_MAX_ASSET_BYTES = (/* unused pure expression or super */ null && (500 * 1024 * 1024));
 const emptyPbConfig = () => ({
